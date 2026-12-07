@@ -24,6 +24,8 @@ How much of a larger intrusion detector's behavior survives compression into a m
 
 This study distills a random-forest teacher into small neural students and assesses classification performance alongside probability quality, teacher-response agreement, feature attributions, and fixed-point execution. The repository includes multi-seed experiments, conversion audits, and physical replay on ESP32-C3 and Arduino UNO R4 WiFi boards.
 
+**Status:** under review at IEEE Transactions on Instrumentation and Measurement.
+
 [Research code and results](https://github.com/nishantharkut-research/TinyRF-KD) · [Reproducibility guide](https://github.com/nishantharkut-research/TinyRF-KD/blob/main/REPRODUCIBILITY.md)
 
 ### [Covid-RARS — Respiratory-audio model reliability](https://github.com/nishantharkut-research/Covid-RARS)
